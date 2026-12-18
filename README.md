@@ -1,48 +1,42 @@
-## :wave: &nbsp;Hello Everyone!
+# Olá, eu sou o Yvan Matos 👋
 
+**Desenvolvedor Júnior Front-End & Back-End | JavaScript, React, Node.js, REST APIs**
 
-- 🤔 &nbsp; Explorando novas tecnologias e desenvolvendo soluções de software.
-- 🎓 &nbsp; Estudando Ciência da Computação na <a href="https://estacio.br/">Estácio</a>.
-- 🌱 &nbsp; Aprendendo mais sobre **React**.
-<br/>
+> Junior front-end & back-end developer based in Rio de Janeiro, Brazil,
+> open to on-site/hybrid roles in Rio de Janeiro, Niterói and São Gonçalo,
+> and to remote work.
 
-### :rocket: &nbsp;Minhas Skills
-  
-  ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-  ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-  ![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-  
-**Outras Habilidades**
+Estudei Ciência da Computação na Estácio (2019–2023) e venho me
+especializando em desenvolvimento web com JavaScript, React e Node.js,
+com formações da Alura em Front-end e React JS.
 
-  ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-  ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-  ![SCSS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-  ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-  ![JQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-  ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-  
-**Ferramentas de Desenvolvimento**
- 
- <div style="display: flex">
-  <img style="margin-right: 10px" height="30px" src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" />
-  <img style="margin-right: 10px" height="30px" src="https://github.com/devicons/devicon/blob/master/icons/intellij/intellij-original.svg" />
-  <img style="margin-right: 10px" height="30px" src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" />
-  <img style="margin-right: 10px" height="30px" src="https://github.com/devicons/devicon/blob/master/icons/xd/xd-line.svg" />
-</div>
+Desde 2023, atuo como freelancer com arte e edição de vídeo enquanto sigo
+estudando e praticando desenvolvimento. Antes disso, trabalhei com design
+e diagramação em jornais. Essa trajetória me deu uma base visual forte para
+front-end — composição, tipografia, ritmo e atenção a detalhe — além de
+experiência real com clientes, prazos e entregas.
 
-<!--
-<br/>
+Busco uma oportunidade júnior em front-end, back-end ou full-stack,
+presencial ou híbrida em Niterói, São Gonçalo ou Rio de Janeiro, ou remota.
 
-<a href="https://github.com/yvanmatos">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yvanmatos&theme=dracula&show_icons=true" />
-</a>
+Inglês avançado para leitura, escrita e compreensão auditiva; conversação
+em desenvolvimento.
 
-<br/>
--->
-<br/>
+## Stack
 
-### :earth_americas: &nbsp;Onde me encontrar:
+- **Front-end:** JavaScript, React.js, HTML, CSS
+- **Back-end:** Node.js, Express.js, REST APIs, Java
+- **Banco de dados:** PostgreSQL, MongoDB
+- **Ferramentas:** Git, GitHub
 
-[![Linkedin: Yvan Matos](https://img.shields.io/badge/-YVANMATOS-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yvan-matos/)](https://www.linkedin.com/in/yvan-matos/)
-[![GitHub SEU NOME]( https://img.shields.io/github/followers/yvanmatos?label=follow&style=social)](https://github.com/yvanmatos)
+## Projeto em destaque
+
+### [Pomodoro Timer](https://github.com/yvanmatos/pomodoro-timer)
+Temporizador Pomodoro em HTML, CSS e JavaScript, com durações configuráveis
+de foco e pausas.
+**Demo:** https://pomodoro-timer-mocha.vercel.app/
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/yvan-matos/
+- GitHub: https://github.com/yvanmatos
