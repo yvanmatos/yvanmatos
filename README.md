@@ -6,7 +6,7 @@
 > open to on-site/hybrid roles in Rio de Janeiro, Niterói and São Gonçalo,
 > and to remote work.
 
-Estudei Ciência da Computação na Estácio (2019–2023) e venho me
+Curso Ciência da Computação na Estácio e venho me
 especializando em desenvolvimento web com JavaScript, React e Node.js,
 com formações da Alura em Front-end e React JS.
 
